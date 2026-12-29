@@ -81,7 +81,7 @@ It is intentionally small.
 - The demo includes a few placeholder images. Replace them with your own photos.
 - Likes are stored in browser `localStorage` (per browser/device).
 - For real delivery, generate thumbnails and keep originals in `photos/`.
-- The "Download all" button expects a zip file (`SEU4Natalie.zip` by default in the demo markup) if you want that feature.
+- The "Download all" button can link to a zip archive of the full set (update the `href` in `index.html` if you want this feature).
 
 ## License / attribution
 
