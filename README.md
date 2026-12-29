@@ -87,8 +87,8 @@ It is intentionally small.
 
 This project is shared under the **Spatilabs Attribution License** (see [LICENSE](./LICENSE)).
 
-You may use, modify, and self-host it, including commercially, **but you must keep visible credit with a link to the original author GitHub:** https://github.com/t3oc
+You may use, modify, and self-host it, including commercially, **but you must keep visible credit with a link to the original author GitHub:** https://github.com/laditeo
 
 ## Credit
 
-Made by [t3oc / Spatilabs](https://github.com/t3oc).
+Made by [laditeo / Spatilabs](https://github.com/laditeo).
