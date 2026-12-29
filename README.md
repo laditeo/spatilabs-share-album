@@ -92,3 +92,5 @@ You may use, modify, and self-host it, including commercially, **but you must ke
 ## Credit
 
 Made by [laditeo / Spatilabs](https://github.com/laditeo).
+
+More projects: [spatilabs.co](https://spatilabs.co)
