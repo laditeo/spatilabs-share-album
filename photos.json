@@ -1,0 +1,56 @@
+{
+  "media_files": [
+    {
+      "name": "1.JPG",
+      "type": "image"
+    },
+    {
+      "name": "2.JPG",
+      "type": "image"
+    },
+    {
+      "name": "3.JPG",
+      "type": "image"
+    },
+    {
+      "name": "4.JPG",
+      "type": "image"
+    },
+    {
+      "name": "5.JPG",
+      "type": "image"
+    },
+    {
+      "name": "6.JPG",
+      "type": "image"
+    }
+  ],
+  "files": [
+    {
+      "name": "1.JPG",
+      "type": "image"
+    },
+    {
+      "name": "2.JPG",
+      "type": "image"
+    },
+    {
+      "name": "3.JPG",
+      "type": "image"
+    },
+    {
+      "name": "4.JPG",
+      "type": "image"
+    },
+    {
+      "name": "5.JPG",
+      "type": "image"
+    },
+    {
+      "name": "6.JPG",
+      "type": "image"
+    }
+  ],
+  "manifest": "photos.json",
+  "count": 6
+}
